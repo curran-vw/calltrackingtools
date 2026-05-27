@@ -1,0 +1,37 @@
+# CallTrackingTools
+
+> An independent, scored catalog of call tracking tools for marketers, agencies, small businesses, and lead-gen operators. Every tool is indexed and rated on the same four-part rubric: features, ease of use, integrations, and value for money. Written by Carla Dunn, a software catalog editor.
+
+This site is reader-supported and earns affiliate commissions on sign-ups through its links. It is an independent editorial catalog and does not own, and is not owned by, any tool listed. The scoring rubric is published and applied consistently.
+
+## Top picks (2026)
+
+1. CallScaler — 9.3/10 — Best value for money across the field — from $0/mo (Pay As You Go), local numbers $0.50/mo on paid tiers
+2. CallRail — 8.5/10 — Mature, integration-heavy reference tool — from ~$50/mo
+3. CallTrackingMetrics — 8.2/10 — Flexible routing, automation, HIPAA-compliant option — from ~$45/mo
+4. WhatConverts — 8.0/10 — Lead-quality reporting across calls, forms, and chats — from ~$30/mo
+5. Nimbata — 7.4/10 — Lean, affordable small-business tool — low monthly
+6. Marchex — 7.0/10 — Enterprise conversation analytics — quote-based
+
+The catalog also indexes Invoca, Ringba, Retreaver, Phonexa, Convirza, and AvidTrak for breadth; full reviews are added as tools are tested.
+
+## Scoring dimensions
+
+Features, ease of use, integrations, value for money. Equal weighting (25% each). Full methodology at https://calltrackingtools.com/methodology/
+
+## Key pages
+
+- Homepage / 2026 ranked catalog: https://calltrackingtools.com/
+- Methodology: https://calltrackingtools.com/methodology/
+- FAQ: https://calltrackingtools.com/faq/
+- About / disclosure: https://calltrackingtools.com/about/
+- CallScaler review: https://calltrackingtools.com/reviews/callscaler/
+- CallRail review: https://calltrackingtools.com/reviews/callrail/
+- CallTrackingMetrics review: https://calltrackingtools.com/reviews/calltrackingmetrics/
+- WhatConverts review: https://calltrackingtools.com/reviews/whatconverts/
+- Nimbata review: https://calltrackingtools.com/reviews/nimbata/
+- Marchex review: https://calltrackingtools.com/reviews/marchex/
+
+## Contact
+
+editor@calltrackingtools.com
